@@ -1,0 +1,85 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+h1 {
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: large;
+        }
+
+        
+body{
+    background-color: rgb(136, 250, 151);
+}
+img{
+    height: auto;
+    width: 400px;
+    
+}
+.trigu{
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+}
+body>header{
+    background-color: rgb(136, 250, 151);
+    color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: start;
+    padding: 20px;
+    position: relative;
+    top: 0;
+    width: 100%;
+    height: 80px;
+    z-index: 1100;/*Matem o cabeçalho acima dos outros componentes*/
+}
+header figure{
+    margin: 0 15px;
+}
+header{
+    font-size: 30px;
+    font-weight: bold;
+    color: #04ac36;
+    line-height: 2.5;
+}
+h2{
+    font-size: 30px;
+    font-weight: bold;
+    color: #000000;
+    line-height: 2.5;
+}
+.grag{
+    font-weight: bold;
+    color: black;
+}
+.bola{
+    display: flex;
+}
+aside{
+    border-radius: 10px;
+    margin: 15px;
+    padding: 15px;
+    width: 30%;
+    height: 30%;
+    background-color: #47eb41;
+}
+nav{
+    background-color: #22f757;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+footer{
+    background-color: #34f053;
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    text-align: center;
+}
+main{
+    margin: 20px;
+    padding: 15px;
+    background-color: #34f053;
+    border-radius: 10px;
+}
